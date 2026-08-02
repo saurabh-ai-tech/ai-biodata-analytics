@@ -1,0 +1,37 @@
+[project]
+name = "ai-biodata-analytics"
+version = "0.1.0"
+description = "AI Biodata Analytics"
+readme = "README.md"
+requires-python = ">=3.13"
+
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "langgraph",
+    "langchain",
+    "langchain-core",
+    "langchain-google-genai",
+    "google-generativeai",
+    "motor",
+    "pymongo",
+    "pydantic",
+    "pydantic-settings",
+    "python-dotenv",
+    "loguru",
+    "orjson",
+    "httpx",
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "plotly"
+]
+
+[tool.black]
+line-length = 88
+
+[tool.isort]
+profile = "black"
+
+[tool.ruff]
+line-length = 88
